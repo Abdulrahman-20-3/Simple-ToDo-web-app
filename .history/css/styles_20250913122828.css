@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    padding: 50px 0;
+}
+
+.container {
+    background-color: #fff;
+    width: 400px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #052699;
+    margin-bottom: 20px;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input-section input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.input-section input[type="date"] {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.input-section button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #0742d9;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.input-section button:hover {
+    background-color: #052699;
+}
+
+.filter-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #d9d9d9;
+    transition: background 0.3s;
+}
+
+.filter-btn.active {
+    background-color: #0742d9;
+    color: #fff;
+}
+
+#task-list {
+    list-style: none;
+}
+
+.task-item {
+    background-color: #f0f0f0;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    transition: transform 0.2s;
+}
+
+.task-item.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.task-item:hover {
+    transform: scale(1.02);
+}
+
+.task-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.task-actions button {
+    margin-left: 5px;
+    border: none;
+    cursor: pointer;
+    padding: 5px 8px;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+.task-actions .edit-btn {
+    background-color: #ffb800;
+    color: #fff;
+}
+
+.task-actions .delete-btn {
+    background-color: #ff4c4c;
+    color: #fff;
+}
+
+.task-actions .complete-btn {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.task-actions button:hover {
+    opacity: 0.8;
+}

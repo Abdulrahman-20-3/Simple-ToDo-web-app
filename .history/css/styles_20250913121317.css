@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 50px 0;
+}
+
+.container {
+  background: #ffffff;
+  width: 450px;
+  max-width: 95%;
+  padding: 30px 25px;
+  border-radius: 25px;
+  box-shadow: 0px 20px 40px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.input-section, .search-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.input-section input, .search-section input {
+  flex: 1;
+  padding: 12px 15px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: #f1f3f6;
+}
+
+.input-section input:focus, .search-section input:focus {
+  background: #e0e5f2;
+}
+
+.input-section button {
+  background: #4a6cf7;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.input-section button:hover {
+  background: #3c57d1;
+  transform: scale(1.1);
+}
+
+.filter-section {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  cursor: pointer;
+  padding: 8px 18px;
+  border: none;
+  background-color: #ddd;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.filter-btn.active {
+  background-color: #4a6cf7;
+  color: white;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  margin-bottom: 15px;
+  border-radius: 25px;
+  background: #f9f9f9;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.1);
+}
+
+li.completed {
+  background: #d1ffd1;
+  text-decoration: line-through;
+  color: #555;
+}
+
+li.overdue {
+  background: #ffd6d6;
+}
+
+li span {
+  flex: 1;
+  word-break: break-word;
+}
+
+li button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  margin-left: 10px;
+  font-size: 18px;
+  transition: 0.2s;
+}
+
+li button:hover {
+  color: #4a6cf7;
+}
+
+@media screen and (max-width: 500px) {
+  .container {
+    width: 95%;
+    padding: 20px 15px;
+  }
+
+  .input-section input, .input-section button {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+}
